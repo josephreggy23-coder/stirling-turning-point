@@ -1,5 +1,6 @@
 <!-- umbrella-banner -->
-<p align="center"><img src=".github/banner.png" alt="Stirling Turning Point: verify track" width="100%"></p>
+<p align="center"><img src=".github/banner.png" alt="A Closed-Form Turning Point for Third-Order Stirling Polynomial Zeros" width="100%"><br><sub>Banner: EEG recording photo by Laurens R. Krol, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and desaturated.</sub></p>
+<!-- /umbrella-banner -->
 
 # Exact turning point for Stirling polynomial zeros
 
