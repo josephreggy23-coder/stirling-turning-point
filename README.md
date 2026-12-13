@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="A Closed-Form Turning Point for Third-Order Stirling Polynomial Zeros" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # Exact turning point for Stirling polynomial zeros
 
 A turning point for the zeros of third-order Stirling cycle polynomials (Deb-Sokal, Problem 7.4) in closed form. The closed form is proved and its key identities are checked in Lean. Convergence of the zeros to it is heuristic and numerical.
