@@ -8,6 +8,6 @@ A turning point for the zeros of third-order Stirling cycle polynomials (Deb–S
 
 - Paper: [paper.pdf](paper.pdf)
 - Verify: `lake exe cache get && lake env lean StirlingTip.lean`
-- Collection: [leanconjectures](https://github.com/josephreggy23-coder/leanconjectures)
+- Collection: [lean-conjecture-notes](https://github.com/josephreggy23-coder/lean-conjecture-notes)
 
 Not peer reviewed. Priority is not asserted; corrections are welcome through issues.
