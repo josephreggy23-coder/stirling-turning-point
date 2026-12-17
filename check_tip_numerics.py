@@ -1,4 +1,4 @@
-"""Numerical check of the predicted tip and Airy correction (needs python-flint, numpy)."""
+"""Numerical check of the predicted tip and Airy correction (needs python-flint, numpy, mpmath)."""
 import numpy as np
 from math import comb
 def polys(r,N,cyc):
