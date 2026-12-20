@@ -9,3 +9,7 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# Python virtual environments
+.venv/
+venv/
