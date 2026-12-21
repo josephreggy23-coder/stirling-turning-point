@@ -1,3 +1,4 @@
+"""Print the closed-form turning point and its Airy correction constants (needs mpmath)."""
 from mpmath import *
 mp.dps=20
 th=findroot(lambda t:tan(t/2)*(3+cos(t))/2-t,1.97); w=expj(-th); y=1-w
