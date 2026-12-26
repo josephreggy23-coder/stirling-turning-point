@@ -2,7 +2,12 @@
 import numpy as np
 from math import comb
 def polys(r,N,cyc):
-    # T(m,k): perms/partitions of [m] into k blocks of size>=r: T(m+1,k) = a*T(m,k) + C(m,r-1)*w*T(m+1-r,k-1), with a=m, w=(r-1)! for cycles and a=k, w=1 for subsets
+    """Return n -> exact integer coefficients [T(n+(r-1)k, k) for k = 0..n].
+
+    T(m,k) counts permutations (cyc true) or set partitions (cyc false) of [m] into k
+    cycles or blocks of size >= r: T(m+1,k) = a*T(m,k) + C(m,r-1)*w*T(m+1-r,k-1),
+    with a=m, w=(r-1)! for cycles and a=k, w=1 for subsets.
+    """
     M=N*r+5; K=N; T=[[0]*(K+2) for _ in range(M+1)]; T[0][0]=1
     f=1
     for i in range(2,r): f*=i
