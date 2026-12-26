@@ -8,6 +8,7 @@ A turning point for the zeros of third-order Stirling cycle polynomials (Deb–S
 
 - Paper: [paper.pdf](paper.pdf)
 - Verify: `lake exe cache get && lake env lean StirlingTip.lean` (Lean 4.36.0, pinned in `lean-toolchain`)
+- Python dependencies: `python -m pip install python-flint numpy mpmath`
 - Numerics: `python check_tip_numerics.py` (needs python-flint, numpy, mpmath)
 - Constants: `python tip_constants.py` prints the turning point and the three Airy branches (needs mpmath)
 - Collection: [lean-conjecture-notes](https://github.com/josephreggy23-coder/lean-conjecture-notes)
